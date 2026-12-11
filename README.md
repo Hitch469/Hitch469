@@ -1,13 +1,13 @@
 
 <div align="center">
 
-# ◈ MUNKH-ORGIL
+# Hi, I'm Munkh-Orgil 👋
 
-### Aspiring Software Developer | Civil Engineer | ICT Student
+### ICT Student | Civil Engineer | Aspiring Software Developer
 
 📍 Lappeenranta, Finland 🇫🇮
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=From+Civil+Engineering+to+Software;Building+My+Own+AI+Assistant;Learning+Something+New+Every+Day;Learn+Build+Improve+Repeat" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Learning+by+Building;Developing+My+Own+AI+Assistant;Exploring+Software+and+Technology" />
 
 </div>
 
@@ -15,44 +15,30 @@
 
 ## 👨‍💻 About Me
 
-I am a civil engineer with six years of professional experience, currently studying Information and Communication Technology at Sampo in Lappeenranta, Finland.
+I'm a former civil engineer with six years of work experience, currently studying ICT at Sampo in Lappeenranta, Finland.
 
-I am transitioning into software development through practical projects, experimentation and continuous learning.
-
-- 🏗️ Bachelor's degree in Civil Engineering
-- 🎓 ICT student at Sampo
-- 🤖 Developing my own personal AI assistant
-- 💻 Interested in software development, AI and automation
-- 🎯 Open to junior developer and trainee opportunities
+I've always been interested in technology, and now I'm working towards a career in software development. I enjoy building personal projects, trying new technologies and learning through practice.
 
 ---
 
-## 🤖 Flagship Project — J.A.R.V.I.S.
+## 🤖 Currently Working On — JARVIS
 
-<div align="center">
+I'm currently developing JARVIS, a personal AI assistant that runs locally on my computer. My goal is to create an intelligent assistant that combines AI, voice interaction, automation and system monitoring.
 
-### Personal AI Assistant
+The project is still in development, and I'm continuously adding new features and improving existing ones.
 
-![Status](https://img.shields.io/badge/Status-Active_Development-00BFFF?style=for-the-badge)
-![AI](https://img.shields.io/badge/AI-Local_LLM-6366F1?style=for-the-badge)
-![Source](https://img.shields.io/badge/Source-Private-64748B?style=for-the-badge)
+### Features
 
-</div>
-
-JARVIS is my personal AI assistant project, designed to combine artificial intelligence, voice interaction, computer automation and real-time system monitoring into a single desktop application.
-
-### Key Features
-
-- Local AI powered by Ollama
-- Voice recognition and text-to-speech
+- Local AI and voice interaction
+- Speech recognition and text-to-speech
 - Persistent conversation memory
-- Desktop and browser automation
-- Interactive desktop interface
-- CPU, GPU and RAM monitoring
-- Financial market analysis and demo trading research
-- Strategy backtesting and signal analysis
+- Computer and browser automation
+- Real-time system monitoring
+- Gold and Bitcoin market analysis
+- Trading strategy research and backtesting
+- Custom desktop interface
 
-### Technologies Used in JARVIS
+### Technologies Used
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=python,react,ts,flask,qt" />
@@ -62,19 +48,21 @@ JARVIS is my personal AI assistant project, designed to combine artificial intel
 Ollama · Whisper · PySide6 · CUDA · MetaTrader 5
 </p>
 
-> JARVIS is my most significant personal software project so far. It is an ongoing learning project developed through hands-on experimentation and AI-assisted development.
+I use AI-assisted development to explore new ideas, solve problems and learn how different technologies work together.
 
-**Source code:** Private repository
+🔒 The source code is currently private.
 
 ---
 
-## ⚡ Currently Learning
+## 💻 Learning & Exploring
+
+I'm still developing my programming skills and exploring different areas of software development.
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=html,css,js,python,react,nodejs,ts,docker" />
 </p>
 
-## 🛠️ Development Tools
+### Development Tools
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=git,github,vscode,windows,linux" />
@@ -82,17 +70,17 @@ Ollama · Whisper · PySide6 · CUDA · MetaTrader 5
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 My Projects
 
-| Project | Description | Status |
-|---------|-------------|--------|
-| 🤖 **JARVIS AI Assistant** | Personal AI, automation and system monitoring | In development |
-| 🌐 **[AETHERSTREAM](https://github.com/Hitch469/Munkh-Orgil)** | Animated web experience | Public |
-| 📝 **[Notes App](https://github.com/Hitch469/Notes-app)** | Simple note-taking application | Public |
+| Project | Description |
+|---------|-------------|
+| 🤖 **JARVIS** | Personal AI assistant and automation system |
+| 🌐 **[AETHERSTREAM](https://github.com/Hitch469/Munkh-Orgil)** | Animated web project |
+| 📝 **[Notes App](https://github.com/Hitch469/Notes-app)** | Simple note-taking application |
 
 ---
 
-## 📊 GitHub Activity
+## 🔥 GitHub Streak
 
 <div align="center">
 
@@ -100,7 +88,9 @@ Ollama · Whisper · PySide6 · CUDA · MetaTrader 5
 
 </div>
 
-## 🐍 Contribution Graph
+---
+
+## 📈 Contribution Graph
 
 <div align="center">
 
@@ -112,27 +102,25 @@ Ollama · Whisper · PySide6 · CUDA · MetaTrader 5
 
 ## 🎯 Current Goals
 
-- Improve my programming fundamentals
+- Improve my programming skills
 - Continue developing JARVIS
-- Build practical full-stack applications
+- Build practical software projects
 - Learn software architecture
+- Explore artificial intelligence and automation
 - Contribute to open-source projects
-- Start my professional software development career
 
 ---
 
-## 📫 Connect With Me
+## 📫 Contact
 
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-Contact_Me-0284C7?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Orgil469@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Hitch469-181717?style=for-the-badge&logo=github)](https://github.com/Hitch469)
 
-**Open to junior developer and trainee opportunities in Finland.**
-
 ---
 
-### ◈ LEARN • BUILD • IMPROVE • REPEAT
+### ◈ Learn • Build • Improve • Repeat
 
 <img src="https://komarev.com/ghpvc/?username=Hitch469&label=Profile%20Views&color=0284C7&style=for-the-badge" />
 
