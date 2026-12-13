@@ -7,7 +7,10 @@
 
 📍 Lappeenranta, Finland 🇫🇮
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Learning+by+Building;Developing+My+Own+AI+Assistant;Exploring+Software+and+Technology" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Learning+by+Building;Developing+My+Own+AI+Assistant;Building+Useful+Web+Applications;Exploring+Software+and+Technology" />
+
+[![Hitch Lab](https://img.shields.io/badge/Hitch_Lab-Open_Website-849B77?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hitch469.github.io)
+[![GitHub](https://img.shields.io/badge/GitHub-Hitch469-181717?style=for-the-badge&logo=github)](https://github.com/Hitch469)
 
 </div>
 
@@ -18,6 +21,49 @@
 I'm a former civil engineer with six years of work experience, currently studying ICT at Sampo in Lappeenranta, Finland.
 
 I've always been interested in technology, and now I'm working towards a career in software development. I enjoy building personal projects, trying new technologies and learning through practice.
+
+---
+
+## 🌿 Hitch Lab — Useful Little Things
+
+Hitch Lab is my personal collection of free web tools for everyday life, learning and software development.
+
+I started this project to build practical applications that people can actually use. My goal is to keep everything simple, accessible and useful.
+
+### Available Tools
+
+| Tool | Features |
+|------|----------|
+| 📄 **PDF Tools** | Merge, extract, rotate, delete and reorder PDF pages |
+| 👁️ **PDF Preview** | Review and compare original and edited documents before downloading |
+| 📝 **Quick Notes** | Write and automatically save notes locally |
+| 💻 **JSON Editor** | Format, validate and minify JSON |
+
+### Currently in Development
+
+- QR Generator
+- Image Studio
+- Color Studio
+- More everyday and developer tools
+
+### Technologies Used
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=react,ts,vite,css,github,githubactions" />
+</p>
+
+<p align="center">
+PDF-lib · React Icons · Lucide React
+</p>
+
+All document processing happens locally in the browser, without uploading files to a server. No account is required.
+
+<div align="center">
+
+[![Launch Hitch Lab](https://img.shields.io/badge/Launch-Hitch_Lab-849B77?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hitch469.github.io)
+[![Source Code](https://img.shields.io/badge/View-Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/Hitch469/Hitch469.github.io)
+
+</div>
 
 ---
 
@@ -72,11 +118,12 @@ I'm still developing my programming skills and exploring different areas of soft
 
 ## 🚀 My Projects
 
-| Project | Description |
-|---------|-------------|
-| 🤖 **JARVIS** | Personal AI assistant and automation system |
-| 🌐 **[AETHERSTREAM](https://github.com/Hitch469/Munkh-Orgil)** | Animated web project |
-| 📝 **[Notes App](https://github.com/Hitch469/Notes-app)** | Simple note-taking application |
+| Project | Description | Link |
+|---------|-------------|------|
+| 🌿 **Hitch Lab** | Free everyday and developer tools | [Live Website](https://hitch469.github.io) |
+| 🤖 **JARVIS** | Personal AI assistant and automation system | Private |
+| 🌐 **AETHERSTREAM** | Animated web project | [Repository](https://github.com/Hitch469/Munkh-Orgil) |
+| 📝 **Notes App** | Simple note-taking application | [Repository](https://github.com/Hitch469/Notes-app) |
 
 ---
 
@@ -104,6 +151,7 @@ I'm still developing my programming skills and exploring different areas of soft
 
 - Improve my programming skills
 - Continue developing JARVIS
+- Expand Hitch Lab with useful applications
 - Build practical software projects
 - Learn software architecture
 - Explore artificial intelligence and automation
@@ -117,6 +165,7 @@ I'm still developing my programming skills and exploring different areas of soft
 
 [![Email](https://img.shields.io/badge/Email-Contact_Me-0284C7?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Orgil469@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Hitch469-181717?style=for-the-badge&logo=github)](https://github.com/Hitch469)
+[![Website](https://img.shields.io/badge/Website-Hitch_Lab-849B77?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hitch469.github.io)
 
 ---
 
