@@ -1,161 +1,159 @@
 
 <div align="center">
 
-# Hi, I'm Munkh-Orgil
+# Munkh-Orgil
 
-### ICT Student | Civil Engineer | Aspiring Software Developer
+**ICT Student · Civil Engineer · Software Development**
 
 Lappeenranta, Finland
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Learning+by+Building;Developing+My+Own+AI+Assistant;Building+Useful+Web+Applications;Exploring+Software+and+Technology" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=21&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Learning+by+Building;Turning+Ideas+into+Software;Exploring+AI+and+Automation" />
 
-[![Hitch Lab](https://img.shields.io/badge/Hitch_Lab-Open_Website-849B77?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hitch469.github.io)
-[![GitHub](https://img.shields.io/badge/GitHub-Hitch469-181717?style=for-the-badge&logo=github)](https://github.com/Hitch469)
+<br>
+
+[![Hitch Lab](https://img.shields.io/badge/Hitch_Lab-Live_Website-849B77?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hitch469.github.io)
+[![Email](https://img.shields.io/badge/Contact-64748B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Orgil469@gmail.com)
 
 </div>
 
 ---
 
-## About Me
+## About me
 
 I'm a former civil engineer with six years of work experience, currently studying ICT at Sampo in Lappeenranta, Finland.
 
-I've always been interested in technology, and now I'm working towards a career in software development. I enjoy building personal projects, trying new technologies and learning through practice.
+My interest in technology led me towards software development. I enjoy building practical applications, experimenting with new technologies and understanding how different systems work together.
+
+> Learning through curiosity, experimentation and real projects.
 
 ---
 
-## Hitch Lab — Useful Little Things
+## Featured projects
 
-Hitch Lab is my personal collection of free web tools for everyday life, learning and software development.
+### Hitch Lab
 
-I started this project to build practical applications that people can actually use. My goal is to keep everything simple, accessible and useful.
+![Status](https://img.shields.io/badge/Status-Live-849B77?style=flat-square)
+![Version](https://img.shields.io/badge/Version-1.0-64748B?style=flat-square)
+![Hosting](https://img.shields.io/badge/Hosted_on-GitHub_Pages-334155?style=flat-square)
 
-### Available Tools
+**Useful little things.**
 
-| Tool | Features |
-|------|----------|
-| **PDF Tools** | Merge, extract, rotate, delete and reorder PDF pages |
-| **PDF Preview** | Review and compare original and edited documents before downloading |
-| **Quick Notes** | Write and automatically save notes locally |
+Hitch Lab is a growing collection of free web tools for everyday life, learning and software development.
+
+I started this project to create practical applications that people can actually use. Everything is designed to be simple, accessible and free.
+
+| Application | Functionality |
+|:------------|:--------------|
+| **PDF Tools** | Merge, extract, rotate, delete and reorder pages |
+| **PDF Preview** | Compare original and edited documents |
+| **Quick Notes** | Write and save notes locally |
 | **JSON Editor** | Format, validate and minify JSON |
 
-### Currently in Development
+**In development:** QR Generator, Image Studio, Color Studio and more.
 
-- QR Generator
-- Image Studio
-- Color Studio
-- More everyday and developer tools
-
-### Technologies Used
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=react,ts,vite,css,github,githubactions" />
+<p>
+<img src="https://skillicons.dev/icons?i=react,ts,vite,css,githubactions" />
 </p>
 
-<p align="center">
 PDF-lib · React Icons · Lucide React
-</p>
 
-All document processing happens locally in the browser, without uploading files to a server. No account is required.
+All PDF processing happens locally in the browser. No document uploads, no account required.
 
-<div align="center">
+[![Launch Hitch Lab](https://img.shields.io/badge/Launch_Hitch_Lab-849B77?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hitch469.github.io)
+[![Source Code](https://img.shields.io/badge/Source_Code-334155?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hitch469/Hitch469.github.io)
 
-[![Launch Hitch Lab](https://img.shields.io/badge/Launch-Hitch_Lab-849B77?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hitch469.github.io)
-[![Source Code](https://img.shields.io/badge/View-Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/Hitch469/Hitch469.github.io)
+<br>
 
-</div>
+### JARVIS — Personal AI Assistant
 
----
+![Status](https://img.shields.io/badge/Status-In_Development-38BDF8?style=flat-square)
+![Architecture](https://img.shields.io/badge/Architecture-Local_AI-64748B?style=flat-square)
+![Source](https://img.shields.io/badge/Source-Private-334155?style=flat-square)
 
-## Currently Working On — JARVIS
+JARVIS is a personal AI assistant that I'm developing for my own computer.
 
-I'm currently developing JARVIS, a personal AI assistant that runs locally on my computer. My goal is to create an intelligent assistant that combines AI, voice interaction, automation and system monitoring.
+The project brings together artificial intelligence, voice interaction, computer automation and system monitoring into a single desktop application.
 
-The project is still in development, and I'm continuously adding new features and improving existing ones.
+| System | Functionality |
+|:-------|:--------------|
+| **Artificial Intelligence** | Local language models and conversation memory |
+| **Voice Interaction** | Speech recognition and text-to-speech |
+| **Automation** | Computer and browser control |
+| **System Monitoring** | Real-time hardware information |
+| **Market Research** | Gold and Bitcoin analysis |
+| **Strategy Research** | Trading strategy backtesting |
+| **Interface** | Custom desktop application |
 
-### Features
-
-- Local AI and voice interaction
-- Speech recognition and text-to-speech
-- Persistent conversation memory
-- Computer and browser automation
-- Real-time system monitoring
-- Gold and Bitcoin market analysis
-- Trading strategy research and backtesting
-- Custom desktop interface
-
-### Technologies Used
-
-<p align="center">
+<p>
 <img src="https://skillicons.dev/icons?i=python,react,ts,flask,qt" />
 </p>
 
-<p align="center">
 Ollama · Whisper · PySide6 · CUDA · MetaTrader 5
-</p>
 
 I use AI-assisted development to explore new ideas, solve problems and learn how different technologies work together.
 
-The source code is currently private.
+The project is actively being developed. Its source code is currently private.
 
 ---
 
-## Learning & Exploring
+## Technology & tools
 
-I'm still developing my programming skills and exploring different areas of software development.
+### Languages
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,python,react,nodejs,ts,docker" />
+<p>
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css" />
 </p>
 
-### Development Tools
+### Frameworks & development
 
-<p align="center">
+<p>
+<img src="https://skillicons.dev/icons?i=react,nodejs,flask,vite,qt,docker" />
+</p>
+
+### Development environment
+
+<p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,windows,linux" />
 </p>
 
+I'm continuously developing my programming skills and exploring new areas of software development.
+
 ---
 
-## My Projects
+## Other projects
 
-| Project | Description | Link |
-|---------|-------------|------|
-| **Hitch Lab** | Free everyday and developer tools | [Live Website](https://hitch469.github.io) |
-| **JARVIS** | Personal AI assistant and automation system | Private |
-| **AETHERSTREAM** | Animated web project | [Repository](https://github.com/Hitch469/Munkh-Orgil) |
+| Project | Description | Explore |
+|:--------|:------------|:--------|
+| **AETHERSTREAM** | Animated web experiment | [Repository](https://github.com/Hitch469/Munkh-Orgil) |
 | **Notes App** | Simple note-taking application | [Repository](https://github.com/Hitch469/Notes-app) |
 
 ---
 
-## GitHub Streak
+## GitHub activity
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Hitch469&theme=tokyonight&hide_border=true" />
+<img width="75%" src="https://streak-stats.demolab.com?user=Hitch469&theme=tokyonight&hide_border=true" />
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hitch469/Hitch469/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="GitHub contribution graph" src="https://raw.githubusercontent.com/Hitch469/Hitch469/output/github-contribution-grid-snake-dark.svg" />
+</picture>
 
 </div>
 
 ---
 
-## Contribution Graph
+## Current focus
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Hitch469/Hitch469/output/github-contribution-grid-snake-dark.svg" />
-
-</div>
-
----
-
-## Current Goals
-
-- Improve my programming skills
-- Continue developing JARVIS
-- Expand Hitch Lab with useful applications
-- Build practical software projects
-- Learn software architecture
-- Explore artificial intelligence and automation
-- Contribute to open-source projects
+- Improving my software development skills
+- Expanding Hitch Lab with useful applications
+- Continuing the development of JARVIS
+- Learning software architecture and automated testing
+- Exploring artificial intelligence and automation
+- Contributing to open-source projects
 
 ---
 
@@ -163,14 +161,14 @@ I'm still developing my programming skills and exploring different areas of soft
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-Contact_Me-0284C7?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Orgil469@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Hitch469-181717?style=for-the-badge&logo=github)](https://github.com/Hitch469)
-[![Website](https://img.shields.io/badge/Website-Hitch_Lab-849B77?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hitch469.github.io)
+[![Email](https://img.shields.io/badge/Email-64748B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Orgil469@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-334155?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hitch469)
+[![Hitch Lab](https://img.shields.io/badge/Hitch_Lab-849B77?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hitch469.github.io)
 
----
+<br>
 
-### Learn · Build · Improve · Repeat
+**Learn · Build · Improve · Repeat**
 
-<img src="https://komarev.com/ghpvc/?username=Hitch469&label=Profile%20Views&color=0284C7&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=Hitch469&label=Profile%20Views&color=64748B&style=flat-square" />
 
 </div>
