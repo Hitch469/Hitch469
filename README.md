@@ -1,11 +1,11 @@
 
 <div align="center">
 
-# Hi, I'm Munkh-Orgil 👋
+# Hi, I'm Munkh-Orgil
 
 ### ICT Student | Civil Engineer | Aspiring Software Developer
 
-📍 Lappeenranta, Finland 🇫🇮
+Lappeenranta, Finland
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Learning+by+Building;Developing+My+Own+AI+Assistant;Building+Useful+Web+Applications;Exploring+Software+and+Technology" />
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 I'm a former civil engineer with six years of work experience, currently studying ICT at Sampo in Lappeenranta, Finland.
 
@@ -24,7 +24,7 @@ I've always been interested in technology, and now I'm working towards a career 
 
 ---
 
-## 🌿 Hitch Lab — Useful Little Things
+## Hitch Lab — Useful Little Things
 
 Hitch Lab is my personal collection of free web tools for everyday life, learning and software development.
 
@@ -34,10 +34,10 @@ I started this project to build practical applications that people can actually 
 
 | Tool | Features |
 |------|----------|
-| 📄 **PDF Tools** | Merge, extract, rotate, delete and reorder PDF pages |
-| 👁️ **PDF Preview** | Review and compare original and edited documents before downloading |
-| 📝 **Quick Notes** | Write and automatically save notes locally |
-| 💻 **JSON Editor** | Format, validate and minify JSON |
+| **PDF Tools** | Merge, extract, rotate, delete and reorder PDF pages |
+| **PDF Preview** | Review and compare original and edited documents before downloading |
+| **Quick Notes** | Write and automatically save notes locally |
+| **JSON Editor** | Format, validate and minify JSON |
 
 ### Currently in Development
 
@@ -67,7 +67,7 @@ All document processing happens locally in the browser, without uploading files 
 
 ---
 
-## 🤖 Currently Working On — JARVIS
+## Currently Working On — JARVIS
 
 I'm currently developing JARVIS, a personal AI assistant that runs locally on my computer. My goal is to create an intelligent assistant that combines AI, voice interaction, automation and system monitoring.
 
@@ -96,11 +96,11 @@ Ollama · Whisper · PySide6 · CUDA · MetaTrader 5
 
 I use AI-assisted development to explore new ideas, solve problems and learn how different technologies work together.
 
-🔒 The source code is currently private.
+The source code is currently private.
 
 ---
 
-## 💻 Learning & Exploring
+## Learning & Exploring
 
 I'm still developing my programming skills and exploring different areas of software development.
 
@@ -116,18 +116,18 @@ I'm still developing my programming skills and exploring different areas of soft
 
 ---
 
-## 🚀 My Projects
+## My Projects
 
 | Project | Description | Link |
 |---------|-------------|------|
-| 🌿 **Hitch Lab** | Free everyday and developer tools | [Live Website](https://hitch469.github.io) |
-| 🤖 **JARVIS** | Personal AI assistant and automation system | Private |
-| 🌐 **AETHERSTREAM** | Animated web project | [Repository](https://github.com/Hitch469/Munkh-Orgil) |
-| 📝 **Notes App** | Simple note-taking application | [Repository](https://github.com/Hitch469/Notes-app) |
+| **Hitch Lab** | Free everyday and developer tools | [Live Website](https://hitch469.github.io) |
+| **JARVIS** | Personal AI assistant and automation system | Private |
+| **AETHERSTREAM** | Animated web project | [Repository](https://github.com/Hitch469/Munkh-Orgil) |
+| **Notes App** | Simple note-taking application | [Repository](https://github.com/Hitch469/Notes-app) |
 
 ---
 
-## 🔥 GitHub Streak
+## GitHub Streak
 
 <div align="center">
 
@@ -137,7 +137,7 @@ I'm still developing my programming skills and exploring different areas of soft
 
 ---
 
-## 📈 Contribution Graph
+## Contribution Graph
 
 <div align="center">
 
@@ -147,7 +147,7 @@ I'm still developing my programming skills and exploring different areas of soft
 
 ---
 
-## 🎯 Current Goals
+## Current Goals
 
 - Improve my programming skills
 - Continue developing JARVIS
@@ -159,7 +159,7 @@ I'm still developing my programming skills and exploring different areas of soft
 
 ---
 
-## 📫 Contact
+## Contact
 
 <div align="center">
 
@@ -169,7 +169,7 @@ I'm still developing my programming skills and exploring different areas of soft
 
 ---
 
-### ◈ Learn • Build • Improve • Repeat
+### Learn · Build · Improve · Repeat
 
 <img src="https://komarev.com/ghpvc/?username=Hitch469&label=Profile%20Views&color=0284C7&style=for-the-badge" />
 
