@@ -6,13 +6,16 @@
 
 Lappeenranta, Finland
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=21&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Learning+by+Building;Working+on+Personal+Projects;Exploring+AI+and+Automation" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=21&duration=3500&pause=1300&color=B6D7B5&center=true&vCenter=true&width=700&lines=Learning+by+Building;Exploring+Local+AI;Building+Tools+for+Everyday+Coding">
+  <img alt="Learning by building" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=21&duration=3500&pause=1300&color=49664E&center=true&vCenter=true&width=700&lines=Learning+by+Building;Exploring+Local+AI;Building+Tools+for+Everyday+Coding">
+</picture>
 
 <br>
 
-[![Hitch Lab](https://img.shields.io/badge/Hitch_Lab-849B77?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hitch469.github.io)
-[![HitchCode](https://img.shields.io/badge/HitchCode-10B981?style=for-the-badge&logo=github&logoColor=white)](https://hitch469.github.io/HitchCode/)
-[![Contact](https://img.shields.io/badge/Contact-64748B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Orgil469@gmail.com)
+[![Hitch Lab](https://img.shields.io/badge/Hitch_Lab-526C47?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hitch469.github.io/)
+[![HitchCode](https://img.shields.io/badge/HitchCode-38685B?style=for-the-badge&logo=github&logoColor=white)](https://hitch469.github.io/HitchCode/)
+[![Contact](https://img.shields.io/badge/Contact-38483F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Orgil469@gmail.com)
 
 </div>
 
@@ -20,13 +23,11 @@ Lappeenranta, Finland
 
 ## About me
 
-Hi, I'm Orgil. I'm originally from Mongolia and currently living in Finland.
+Hi, I'm Orgil. I'm originally from Mongolia and spent six years working in civil engineering before deciding to change my career. I'm currently studying ICT at Sampo in Lappeenranta, Finland.
 
-I spent six years working in civil engineering before deciding to change my career. I've always been interested in computers and technology, so I decided to take that interest a little further. I'm now studying ICT at Sampo in Lappeenranta.
+Most of my projects start with something I want to do on my own computer. I enjoy figuring out how things work and learning through building my own applications.
 
-Most of what I learn outside school comes from working on my own projects. Sometimes I start with a small idea, and a few weeks later it turns into something much bigger than I originally planned.
-
-I also use AI tools during development to help me understand unfamiliar code, troubleshoot problems and try out different approaches.
+I also use AI tools to help me understand unfamiliar code, troubleshoot problems and explore different approaches.
 
 ---
 
@@ -34,128 +35,58 @@ I also use AI tools during development to help me understand unfamiliar code, tr
 
 ### Hitch Lab
 
-[![Website](https://img.shields.io/badge/Website-849B77?style=flat-square&logo=googlechrome&logoColor=white)](https://hitch469.github.io)
-[![Repository](https://img.shields.io/badge/Repository-334155?style=flat-square&logo=github&logoColor=white)](https://github.com/Hitch469/Hitch469.github.io)
+[![Live Website](https://img.shields.io/badge/Live_Website-526C47?style=flat-square&logo=googlechrome&logoColor=white)](https://hitch469.github.io/)
+[![Source Code](https://img.shields.io/badge/Source_Code-38483F?style=flat-square&logo=github&logoColor=white)](https://github.com/Hitch469/Hitch469.github.io)
 
-Hitch Lab started as a place where I could put small tools that I would use myself.
+Hitch Lab started with a simple idea. I wanted to manage PDF files without uploading personal documents to another website.
 
-One of the first things I wanted was a way to manage PDF files without uploading personal documents to another website. From there, I started adding more tools whenever I had an idea.
+Since then, I've added more tools for everyday use, including a notepad, color palette generator and image color extractor.
 
-Currently available:
-
-- **PDF Tools** — Merge, extract, rotate, delete and reorder pages.
-- **Quick Notes** — Write and save notes in the browser.
-- **Color Studio** — Create palettes, generate gradients and extract colors from images.
-- **JSON Editor** — Format and validate JSON.
-
-I'm planning to add image editing tools and a QR code generator next.
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,ts,vite,css,githubactions" />
-</p>
+**Built with:** React, TypeScript, Vite and PDF-lib.
 
 <br>
 
 ### HitchCode
 
-[![Website](https://img.shields.io/badge/Website-10B981?style=flat-square&logo=googlechrome&logoColor=white)](https://hitch469.github.io/HitchCode/)
-[![Repository](https://img.shields.io/badge/Repository-334155?style=flat-square&logo=github&logoColor=white)](https://github.com/Hitch469/HitchCode)
+[![Live Website](https://img.shields.io/badge/Live_Website-38685B?style=flat-square&logo=googlechrome&logoColor=white)](https://hitch469.github.io/HitchCode/)
+[![Source Code](https://img.shields.io/badge/Source_Code-38483F?style=flat-square&logo=github&logoColor=white)](https://github.com/Hitch469/HitchCode)
 
-While working on Hitch Lab, I realized I had quite a few ideas specifically for programming tools. That's how HitchCode became a separate project.
+While working on Hitch Lab, I started collecting ideas for programming tools and eventually decided to give them their own project.
 
-It's also where I'm practicing TypeScript, React, automated testing and organizing larger projects.
+HitchCode currently includes a code editor, formatter, diff checker and JSON editor. It's also where I'm practicing automated testing and learning how to organize larger applications.
 
-| Tool | What it does |
-|:-----|:-------------|
-| Code Assistant | Edit code and check syntax |
-| Code Formatter | Format HTML, CSS, JavaScript and TypeScript |
-| Diff Checker | Compare two versions of code |
-| JSON Editor | Validate, format and minify JSON |
-
-Each tool has its own folder, so I can work on new features without changing the entire application.
-
-I've also added a roadmap to keep track of ideas I want to work on later.
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,ts,vite,css,githubactions" />
-</p>
-
-CodeMirror · Prettier · Babel
+**Built with:** React, TypeScript, CodeMirror, Prettier and Babel.
 
 <br>
 
-### JARVIS — My personal AI assistant
+### JARVIS — Personal AI Assistant
 
-![Status](https://img.shields.io/badge/In_Development-38BDF8?style=flat-square)
-![Source](https://img.shields.io/badge/Private_Project-64748B?style=flat-square)
+![Status](https://img.shields.io/badge/In_Development-657B59?style=flat-square)
+![Source](https://img.shields.io/badge/Private_Project-38483F?style=flat-square)
 
-JARVIS is probably the project I've spent the most time on and the one I'm most proud of so far.
+JARVIS is the project I'm most proud of so far.
 
-It started with a simple question. Could I build my own AI assistant and run it on my computer?
+It started as an experiment to see whether I could run my own AI assistant locally. Over time, I added voice recognition, conversation memory, computer automation, hardware monitoring and a custom desktop interface.
 
-At first, I just wanted to have a conversation with a local AI model. Then I started adding voice recognition, computer controls, memory and eventually a custom desktop interface.
+I've also been experimenting with financial market analysis and automated trading strategies using a demo account.
 
-Some of the things I've worked on:
+Getting everything to work together has taught me a lot about Python, APIs and debugging.
 
-- Running local language models using Ollama.
-- Recognizing voice commands using Whisper.
-- Opening applications and controlling the browser.
-- Saving conversation history between sessions.
-- Monitoring CPU, GPU and memory usage.
-- Connecting a React interface to a Python backend.
-- Experimenting with gold and Bitcoin market analysis.
-- Testing trading strategies using a demo account.
-
-Getting everything to work together has been one of the most challenging parts of the project. It's also where I've learned the most about Python, APIs and debugging.
-
-There's still a lot I want to improve. For now, I'm keeping the source code private.
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,react,ts,flask,qt" />
-</p>
-
-Ollama · Whisper · PySide6 · CUDA · MetaTrader 5
+**Built with:** Python, Ollama, Whisper, PySide6, Flask, React and CUDA.
 
 ---
 
 ## Technologies I work with
 
-### Languages
+<div align="center">
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css" />
-</p>
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nodejs,flask,vite,qt,docker,git,vscode,linux&perline=14" />
 
-### Frameworks and development tools
+</div>
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,flask,vite,qt,docker" />
-</p>
+<br>
 
-### Environment
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,windows,linux" />
-</p>
-
----
-
-## Other projects
-
-| Project | Description |
-|:--------|:------------|
-| [AETHERSTREAM](https://github.com/Hitch469/Munkh-Orgil) | An experiment with web animations and visual effects |
-| [Notes App](https://github.com/Hitch469/Notes-app) | A simple note-taking application |
-
----
-
-## Currently learning
-
-- Full-stack development through the University of Helsinki's Full Stack Open course
-- Writing cleaner and more maintainable code
-- Automated testing and debugging
-- Working with local AI models
-- Software architecture and project organization
+I'm currently working through the University of Helsinki's [Full Stack Open](https://fullstackopen.com/en/) course and improving my understanding of software architecture and automated testing.
 
 ---
 
@@ -163,32 +94,21 @@ Ollama · Whisper · PySide6 · CUDA · MetaTrader 5
 
 <div align="center">
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Hitch469&theme=tokyonight&hide_border=true" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Hitch469&hide_border=true&background=171C19&stroke=344139&ring=B6D7B5&fire=9DC9B5&currStreakNum=E3E9DF&sideNums=E3E9DF&currStreakLabel=B6D7B5&sideLabels=B0BDAA&dates=B0BDAA">
+  <img width="72%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=Hitch469&hide_border=true&background=F7F7F2&stroke=DCE3D7&ring=657B59&fire=38685B&currStreakNum=343B30&sideNums=343B30&currStreakLabel=49664E&sideLabels=526049&dates=526049">
+</picture>
 
+<br>
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hitch469/Hitch469/output/github-contribution-grid-snake-dark.svg" />
-  <img alt="GitHub contribution graph" src="https://raw.githubusercontent.com/Hitch469/Hitch469/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hitch469/Hitch469/output/github-contribution-grid-snake-dark.svg">
+  <img width="100%" alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Hitch469/Hitch469/output/github-contribution-grid-snake.svg">
 </picture>
-
-</div>
-
----
-
-## Get in touch
-
-Feel free to reach out if you'd like to talk about programming, AI or any of my projects.
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-64748B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Orgil469@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-334155?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hitch469)
-[![Hitch Lab](https://img.shields.io/badge/Hitch_Lab-849B77?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hitch469.github.io)
-[![HitchCode](https://img.shields.io/badge/HitchCode-10B981?style=for-the-badge&logo=github&logoColor=white)](https://hitch469.github.io/HitchCode/)
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=Hitch469&label=Profile%20Views&color=64748B&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=Hitch469&label=Profile%20Views&color=526C47&style=flat-square" />
 
 </div>
