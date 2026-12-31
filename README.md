@@ -12,6 +12,7 @@ Lappeenranta, Finland
 <br>
 
 [![Hitch Lab](https://img.shields.io/badge/Hitch_Lab-Live_Website-849B77?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hitch469.github.io)
+[![HitchCode](https://img.shields.io/badge/HitchCode-Developer_Tools-10B981?style=for-the-badge&logo=github&logoColor=white)](https://hitch469.github.io/HitchCode/)
 [![Email](https://img.shields.io/badge/Contact-64748B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Orgil469@gmail.com)
 
 </div>
@@ -61,6 +62,41 @@ All PDF processing happens locally in the browser. No document uploads, no accou
 
 [![Launch Hitch Lab](https://img.shields.io/badge/Launch_Hitch_Lab-849B77?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hitch469.github.io)
 [![Source Code](https://img.shields.io/badge/Source_Code-334155?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hitch469/Hitch469.github.io)
+
+<br>
+### HitchCode
+
+![Status](https://img.shields.io/badge/Status-In_Development-10B981?style=flat-square)
+![Version](https://img.shields.io/badge/Version-1.0-64748B?style=flat-square)
+![Hosting](https://img.shields.io/badge/Hosted_on-GitHub_Pages-334155?style=flat-square)
+
+**Tools for everyday coding.**
+
+HitchCode is a collection of developer tools that I'm building while learning software development.
+
+I started this project because I wanted a place where I could quickly format code, compare changes and test ideas without switching between multiple websites.
+
+| Application | Functionality |
+|:------------|:--------------|
+| **Code Assistant** | Edit code with syntax highlighting and error detection |
+| **Code Formatter** | Format HTML, CSS, JavaScript and TypeScript |
+| **Diff Checker** | Compare code and highlight changes |
+| **JSON Editor** | Validate, format and minify JSON |
+
+**Planned:** SQL Playground, Regex Tester, API Tester, code generators and AI-assisted development tools.
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,ts,vite,css,githubactions" />
+</p>
+
+CodeMirror · Prettier · Babel · Lucide React
+
+Each tool is developed as an independent module, making it easier to maintain and expand the project over time.
+
+All current tools run directly in the browser.
+
+[![Launch HitchCode](https://img.shields.io/badge/Launch_HitchCode-10B981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hitch469.github.io/HitchCode/)
+[![Source Code](https://img.shields.io/badge/Source_Code-334155?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hitch469/HitchCode)
 
 <br>
 
