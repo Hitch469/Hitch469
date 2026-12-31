@@ -11,9 +11,9 @@ Lappeenranta, Finland
 
 <br>
 
-[![Hitch Lab](https://img.shields.io/badge/Hitch_Lab-Live_Website-849B77?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hitch469.github.io)
-[![HitchCode](https://img.shields.io/badge/HitchCode-Developer_Tools-10B981?style=for-the-badge&logo=github&logoColor=white)](https://hitch469.github.io/HitchCode/)
-[![Email](https://img.shields.io/badge/Contact-64748B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Orgil469@gmail.com)
+[![Hitch Lab](https://img.shields.io/badge/Hitch_Lab-849B77?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hitch469.github.io)
+[![HitchCode](https://img.shields.io/badge/HitchCode-10B981?style=for-the-badge&logo=github&logoColor=white)](https://hitch469.github.io/HitchCode/)
+[![Contact](https://img.shields.io/badge/Contact-64748B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Orgil469@gmail.com)
 
 </div>
 
