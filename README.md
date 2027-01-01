@@ -1,114 +1,19 @@
-<div align="center">
+<picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.svg"><source media="(max-width: 700px)" srcset="assets/hero-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Munkh-Orgil, civil engineer and ICT student in Lappeenranta, Finland. now.txt — Improving HitchCode, building JARVIS, learning Full Stack Open, studying ICT at Sampo." width="100%"></picture>
 
-# Munkh-Orgil
+<p align="center">
+<a href="https://hitch469.github.io/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/lab-phone-dark.svg"><source media="(max-width: 700px)" srcset="assets/lab-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/lab-dark.svg"><img src="assets/lab-light.svg" alt="Hitch Lab" width="30%"></picture></a>
+<a href="https://hitch469.github.io/HitchCode/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/code-phone-dark.svg"><source media="(max-width: 700px)" srcset="assets/code-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/code-dark.svg"><img src="assets/code-light.svg" alt="HitchCode" width="30%"></picture></a>
+<a href="mailto:Orgil469@gmail.com"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/contact-phone-dark.svg"><source media="(max-width: 700px)" srcset="assets/contact-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg"><img src="assets/contact-light.svg" alt="Contact" width="30%"></picture></a>
+</p>
 
-**ICT Student · Civil Engineer · Aspiring Software Developer**
+<picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/intro-phone-dark.svg"><source media="(max-width: 700px)" srcset="assets/intro-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg"><img src="assets/intro-light.svg" alt="I spent six years in civil engineering and kept the habit of checking details before I build. Now I study ICT at Sampo and make software I actually use." width="100%"></picture>
 
-Lappeenranta, Finland
+<picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/jarvis-phone-dark.svg"><source media="(max-width: 700px)" srcset="assets/jarvis-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/jarvis-dark.svg"><img src="assets/jarvis-light.svg" alt="01 / PRIVATE · IN DEVELOPMENT JARVIS Working toward hands-free computing. Work shouldn’t depend on being able to use a keyboard or mouse. I’m building JARVIS to help people with physical disabilities use a computer more independently. It runs locally on my PC. I use it to open apps, browse the web and check how my computer is running. EXAMPLE “Jarvis, search YouTube for Python tutorials.” JARVIS “Here are the Python tutorials I found.” Python · Ollama · Whisper · CUDA" width="100%"></picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=21&duration=3500&pause=1300&color=B6D7B5&center=true&vCenter=true&width=700&lines=Learning+by+Building;Exploring+Local+AI;Building+Tools+for+Everyday+Coding">
-  <img alt="Learning by building" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=21&duration=3500&pause=1300&color=49664E&center=true&vCenter=true&width=700&lines=Learning+by+Building;Exploring+Local+AI;Building+Tools+for+Everyday+Coding">
-</picture>
+<a href="https://github.com/Hitch469/Hitch469.github.io"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/hitch-lab-phone-dark.svg"><source media="(max-width: 700px)" srcset="assets/hitch-lab-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hitch-lab-dark.svg"><img src="assets/hitch-lab-light.svg" alt="02 / VIEW CODE Hitch Lab I’m building Hitch Lab for everyday tasks at home and at the office. You can already organize PDFs, take notes and create color palettes. More tools are on the way. React · TypeScript · Vite · pdf-lib" width="100%"></picture></a>
 
-<br>
+<a href="https://github.com/Hitch469/HitchCode"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/hitch-code-phone-dark.svg"><source media="(max-width: 700px)" srcset="assets/hitch-code-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hitch-code-dark.svg"><img src="assets/hitch-code-light.svg" alt="03 / VIEW CODE HitchCode HitchCode brings the tools I use for coding into one place. You can format code, compare changes and edit JSON. I’m planning more tools for testing APIs and writing SQL. TypeScript · CodeMirror · Prettier · Babel" width="100%"></picture></a>
 
-[![Hitch Lab](https://img.shields.io/badge/Hitch_Lab-526C47?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hitch469.github.io/)
-[![HitchCode](https://img.shields.io/badge/HitchCode-38685B?style=for-the-badge&logo=github&logoColor=white)](https://hitch469.github.io/HitchCode/)
-[![Contact](https://img.shields.io/badge/Contact-38483F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Orgil469@gmail.com)
+<picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/stack-phone-dark.svg"><source media="(max-width: 700px)" srcset="assets/stack-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" alt="What I work with Languages Python · TypeScript · JavaScript · HTML · CSS Web &amp; desktop React · Flask · Node.js · Vite · PySide6 Local AI Ollama · Whisper · CUDA Development Git · VS Code · Docker · Linux · GitHub Actions" width="100%"></picture>
 
-</div>
-
----
-
-## About me
-
-Hi, I'm Orgil. I'm originally from Mongolia and spent six years working in civil engineering before deciding to change my career. I'm currently studying ICT at Sampo in Lappeenranta, Finland.
-
-Most of my projects start with something I want to do on my own computer. I enjoy figuring out how things work and learning through building my own applications.
-
-I also use AI tools to help me understand unfamiliar code, troubleshoot problems and explore different approaches.
-
----
-
-## What I'm working on
-
-### Hitch Lab
-
-[![Live Website](https://img.shields.io/badge/Live_Website-526C47?style=flat-square&logo=googlechrome&logoColor=white)](https://hitch469.github.io/)
-[![Source Code](https://img.shields.io/badge/Source_Code-38483F?style=flat-square&logo=github&logoColor=white)](https://github.com/Hitch469/Hitch469.github.io)
-
-Hitch Lab started with a simple idea. I wanted to manage PDF files without uploading personal documents to another website.
-
-Since then, I've added more tools for everyday use, including a notepad, color palette generator and image color extractor.
-
-**Built with:** React, TypeScript, Vite and PDF-lib.
-
-<br>
-
-### HitchCode
-
-[![Live Website](https://img.shields.io/badge/Live_Website-38685B?style=flat-square&logo=googlechrome&logoColor=white)](https://hitch469.github.io/HitchCode/)
-[![Source Code](https://img.shields.io/badge/Source_Code-38483F?style=flat-square&logo=github&logoColor=white)](https://github.com/Hitch469/HitchCode)
-
-While working on Hitch Lab, I started collecting ideas for programming tools and eventually decided to give them their own project.
-
-HitchCode currently includes a code editor, formatter, diff checker and JSON editor. It's also where I'm practicing automated testing and learning how to organize larger applications.
-
-**Built with:** React, TypeScript, CodeMirror, Prettier and Babel.
-
-<br>
-
-### JARVIS — Personal AI Assistant
-
-![Status](https://img.shields.io/badge/In_Development-657B59?style=flat-square)
-![Source](https://img.shields.io/badge/Private_Project-38483F?style=flat-square)
-
-JARVIS is the project I'm most proud of so far.
-
-It started as an experiment to see whether I could run my own AI assistant locally. Over time, I added voice recognition, conversation memory, computer automation, hardware monitoring and a custom desktop interface.
-
-I've also been experimenting with financial market analysis and automated trading strategies using a demo account.
-
-Getting everything to work together has taught me a lot about Python, APIs and debugging.
-
-**Built with:** Python, Ollama, Whisper, PySide6, Flask, React and CUDA.
-
----
-
-## Technologies I work with
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nodejs,flask,vite,qt,docker,git,vscode,linux&perline=14" />
-
-</div>
-
-<br>
-
-I'm currently working through the University of Helsinki's [Full Stack Open](https://fullstackopen.com/en/) course and improving my understanding of software architecture and automated testing.
-
----
-
-## GitHub activity
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Hitch469&hide_border=true&background=171C19&stroke=344139&ring=B6D7B5&fire=9DC9B5&currStreakNum=E3E9DF&sideNums=E3E9DF&currStreakLabel=B6D7B5&sideLabels=B0BDAA&dates=B0BDAA">
-  <img width="72%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=Hitch469&hide_border=true&background=F7F7F2&stroke=DCE3D7&ring=657B59&fire=38685B&currStreakNum=343B30&sideNums=343B30&currStreakLabel=49664E&sideLabels=526049&dates=526049">
-</picture>
-
-<br>
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hitch469/Hitch469/output/github-contribution-grid-snake-dark.svg">
-  <img width="100%" alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Hitch469/Hitch469/output/github-contribution-grid-snake.svg">
-</picture>
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=Hitch469&label=Profile%20Views&color=526C47&style=flat-square" />
-
-</div>
+<div align="center"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/connect-phone-dark.svg"><source media="(max-width: 700px)" srcset="assets/connect-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/connect-dark.svg"><img src="assets/connect-light.svg" alt="Let’s connect. Want to talk about a project? Send me an email." width="100%"></picture><br><a href="mailto:Orgil469@gmail.com?subject=CV%20request"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/resume-phone-dark.svg"><source media="(max-width: 700px)" srcset="assets/resume-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/resume-dark.svg"><img src="assets/resume-light.svg" alt="Request CV by email" width="50%"></picture></a><a href="mailto:Orgil469@gmail.com"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/email-phone-dark.svg"><source media="(max-width: 700px)" srcset="assets/email-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" alt="Email Orgil469@gmail.com" width="50%"></picture></a></div>
