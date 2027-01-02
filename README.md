@@ -44,4 +44,12 @@ Python, TypeScript, JavaScript, HTML, CSS, React, Flask, Node.js, Vite, PySide6,
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" alt="What I work with. Languages: Python, TypeScript, JavaScript, HTML and CSS. Web and desktop: React, Flask, Node.js, Vite and PySide6. Local AI: Ollama, Whisper and CUDA. Development: Git, VS Code, Docker, Linux and GitHub Actions." width="100%"></picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Hitch469/Hitch469/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Hitch469/Hitch469/output/github-contribution-grid-snake.svg"
+    alt="GitHub contribution snake"
+    width="100%">
+</picture>
+
 <div align="center"><a href="mailto:Orgil469@gmail.com?subject=CV%20request"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-resume-dark.svg"><img src="assets/footer-resume-light.svg" alt="Let’s connect. Want to talk about a project? Send me an email. Request CV by email" width="50%"></picture></a><a href="mailto:Orgil469@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-email-dark.svg"><img src="assets/footer-email-light.svg" alt="Email Orgil469@gmail.com" width="50%"></picture></a></div>
