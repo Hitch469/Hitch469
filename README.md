@@ -17,7 +17,7 @@ I spent six years in civil engineering and kept the habit of checking details be
 
 Work shouldn’t depend on being able to use a keyboard or mouse. I’m building JARVIS to help people with physical disabilities use a computer more independently. It runs locally on my PC. I use it to open apps, browse the web and check how my computer is running.
 
-**[Hitch Lab](https://hitch469.github.io/)** · [Source code](https://github.com/Hitch469/HitchLab)
+**[Hitch Lab](https://github.com/Hitch469/HitchLab)** · [Source code](https://github.com/Hitch469/HitchLab)
 
 I’m building Hitch Lab for everyday tasks at home and at the office. You can already organize PDFs, take notes and create color palettes. More tools are on the way.
 
