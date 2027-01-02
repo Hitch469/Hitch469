@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1012" height="352" viewBox="-2 -2 1012 352" role="img" aria-labelledby="title"><defs><pattern id="mesh" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M0 48V0H48" stroke="#68729C" stroke-opacity=".09" fill="none"/></pattern></defs><rect x="8" y="8" width="1000" height="340" rx="18" fill="#68729C"/><rect width="1000" height="340" rx="18" fill="#F2F3FA"/><rect width="1000" height="340" rx="18" fill="url(#mesh)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1012" height="318" viewBox="-2 -2 1012 318" role="img" aria-labelledby="title"><defs><pattern id="mesh" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M0 48V0H48" stroke="#68729C" stroke-opacity=".09" fill="none"/></pattern></defs><rect x="8" y="8" width="1000" height="306" rx="18" fill="#68729C"/><rect width="1000" height="306" rx="18" fill="#F2F3FA"/><rect width="1000" height="306" rx="18" fill="url(#mesh)"/>
 <title id="title">Munkh-Orgil, ICT student and civil engineer in Lappeenranta, Finland. JARVIS waves by the lake.</title>
-<defs><clipPath id="frame"><rect width="1000" height="340" rx="26"/></clipPath>
+<defs><clipPath id="frame"><rect width="1000" height="306" rx="26"/></clipPath>
 <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#F6F5FB"/><stop offset="1" stop-color="#ECE7F8"/></linearGradient>
 <linearGradient id="lake" x2="0" y2="1"><stop stop-color="#B7C7E9"/><stop offset="1" stop-color="#9CA8CC"/></linearGradient>
 <linearGradient id="shell" x2=".35" y2="1"><stop stop-color="#FFFFF4"/><stop offset=".62" stop-color="#EFF1FF"/><stop offset="1" stop-color="#A1BFAF"/></linearGradient>
@@ -18,7 +18,7 @@
 @keyframes nod{0%,8%,40%,100%{transform:translateY(0)}16%,31%{transform:translateY(-1px)}}.head{animation:nod 4.4s ease-in-out infinite}.spark{animation:pulse 2.2s ease-in-out infinite}
 @media(prefers-reduced-motion:reduce){.head,.spark,.hand,.eyes,.cursor{animation:none}}
 .shine{animation:shine 4s ease-in-out infinite}@keyframes shine{50%{opacity:.42;transform:translateX(5px)}}@media(prefers-reduced-motion:reduce){.shine{animation:none}}</style>
-<g clip-path="url(#frame)">
+<g clip-path="url(#frame)"><g transform="scale(1 .9)">
 <rect width="1000" height="340" fill="url(#sky)"/>
 
 <g fill="#E7AD63"><circle cx="650" cy="116" r="95" opacity=".08"/><circle cx="650" cy="116" r="71" opacity=".17"/><circle cx="650" cy="116" r="49"/></g>
@@ -34,7 +34,7 @@
 <use href="#fir" transform="translate(882.0 266) scale(0.08)" fill="#3E4869"/><use href="#fir" transform="translate(897.0 266) scale(0.26)" fill="#3E4869"/><use href="#fir" transform="translate(914.2 266) scale(0.64)" fill="#3E4869"/><use href="#fir" transform="translate(930.9 266) scale(0.40)" fill="#3E4869"/><use href="#fir" transform="translate(949.0 266) scale(0.72)" fill="#3E4869"/><use href="#fir" transform="translate(956.0 266) scale(0.98)" fill="#3E4869"/><use href="#fir" transform="translate(974.5 266) scale(1.24)" fill="#3E4869"/><use href="#fir" transform="translate(984.1 266) scale(1.55)" fill="#3E4869"/><use href="#fir" transform="translate(998.9 266) scale(1.20)" fill="#3E4869"/><use href="#fir" transform="translate(1009.5 266) scale(1.58)" fill="#3E4869"/><use href="#fir" transform="translate(1020.5 266) scale(1.38)" fill="#3E4869"/>
 <path d="M0 293Q190 260 296 310T531 340H0M1000 288Q940 319 830 309T701 340H1000" fill="#3E4869"/>
 <g stroke="#51597C" fill="none" stroke-width="2.4" stroke-linecap="round"><path d="M509 97q9 -3 15 6q4 -9 14 -11M554 66q7 0 12 6q3 -7 11 -9"/></g>
-<rect width="1000" height="340" fill="url(#mesh)"/><g transform="translate(649 3) scale(.71)" font-family="monospace" font-size="21" fill="#303752">
+<rect width="1000" height="340" fill="url(#mesh)"/></g><g transform="translate(649 1) scale(.71)" font-family="monospace" font-size="21" fill="#303752">
 <g transform="translate(129 112) scale(3.9)" stroke="none" shape-rendering="crispEdges">
 <g fill="#252C49">
 <path d="M-5-9H5V-7H6V-1H5V0H-5V-1H-6V-7H-5Z"/>
@@ -69,5 +69,5 @@
 <g transform="translate(51 42)" stroke="#51597C" stroke-width="2" fill="none"><path d="M8 20Q-6 3 8 1Q22 3 8 20Z"/><circle cx="8" cy="8" r="2.5"/></g>
 <text x="81" y="59" font-size="17" font-weight="bold" letter-spacing="2.3" fill="#51597C">LAPPEENRANTA, FINLAND</text>
 <text x="46" y="138" font-size="73" font-weight="700" letter-spacing="-3.6" fill="#303752">Munkh-Orgil</text>
-<text x="51" y="184" font-size="26" fill="#51597C">Civil engineer · ICT student</text>
-</g></g><rect x="1" y="1" width="998" height="338" rx="18" fill="none" stroke="#68729C" stroke-width="2.6"/><style>@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style></svg>
+<text x="51" y="184" font-size="24" fill="#51597C">Civil engineer · ICT student</text>
+</g></g><rect x="1" y="1" width="998" height="304" rx="18" fill="none" stroke="#68729C" stroke-width="2.6"/><style>@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style></svg>
